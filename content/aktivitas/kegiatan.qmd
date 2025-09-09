@@ -2,7 +2,7 @@
 title: "Aktivitas-Aktivitas JASPI"
 date: last-modified
 date-format: "DD/MM/YYYY"
-author: Tim Jaspsi
+author: Tim Jaspi
 ---
 
 Sebagai langkah awal, JASPI akan mengadakan berbagai aktivitas seperti:
@@ -15,4 +15,3 @@ Sebagai langkah awal, JASPI akan mengadakan berbagai aktivitas seperti:
 6. [*Bootcamp*](https://codeworks.me/blog/what-does-bootcamp-mean-and-where-does-it-come-from/) dan [*hackathon*](en.wikipedia.org/wiki/Hackathon)
 7. Kegiatan stakeholder engagement untuk mendukung penghiliran hasil riset
 8. Konvensi tahunan yang dapat memperkuat jejaring peneliti psikologi di Indonesia
-
